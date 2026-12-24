@@ -1,0 +1,4 @@
+local-reports/
+*.log
+*.bak
+.DS_Store
